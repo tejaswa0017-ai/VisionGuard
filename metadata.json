@@ -1,0 +1,7 @@
+{
+  "name": "VisionGuard",
+  "description": "Companion app for visually impaired assistive wearables, featuring obstacle detection alerts, automatic SOS, and emergency contact management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
